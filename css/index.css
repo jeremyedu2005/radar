@@ -81,7 +81,7 @@ footer{
 
 }
 
-@media screen and (min-width: 480px) and (max-width: 639px) {
+@media screen and (min-width: 200px) and (max-width: 639px) {
     .images{
         flex-wrap: wrap;
         justify-content: center;

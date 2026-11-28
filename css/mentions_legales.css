@@ -42,7 +42,7 @@ h1 {
 
 
 
-@media screen and (min-width: 480px) and (max-width: 1080px) {
+@media screen and (min-width: 200px) and (max-width: 1080px) {
     .admin,
     .hébergeur,
     .Propriété,
@@ -51,6 +51,9 @@ h1 {
     .Description,
     .footer,
     .mentions {
-        display: block;  
+        display: block;
+        margin: 0;
+        margin-top: 10px;
+
     }
 }
