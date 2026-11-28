@@ -73,4 +73,4 @@ L'architecture globale, l'implémentation du script et les choix techniques ont 
 
 ## Inspiration
 
-Ce projet s'inspire du projet python [**SAE_Python**](https://github.com/jeremyedu2005/SAE_python) mais avec une logique plus longue,structuré et compréhensible.
+Ce projet s'inspire du projet python [**SAE_Python**](https://github.com/jeremyedu2005/SAE_python) mais avec une logique plus longue,structurée et compréhensible.
