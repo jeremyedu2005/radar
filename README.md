@@ -1,5 +1,6 @@
 ### RADAR
 [Demo](https://www.raodson-jeremy.com/Projets/projet_python/index.html)
+
 Radar est un projet Python permettant de traiter un jeu de données volumineux issu de l'open data français (environ 9,6 millions de lignes) afin de générer automatiquement une interface web statique paginée et responsive permettant de consulter les résultats.
 
 ## Fonctionnalités
@@ -72,4 +73,4 @@ L'architecture globale, l'implémentation du script et les choix techniques ont 
 
 ## Inspiration
 
-Ce projet s'inspire du projet python [**SAE_Python**] (https://github.com/jeremyedu2005/SAE_python) mais avec une logique plus longue,structuré et compréhensible.
+Ce projet s'inspire du projet python [**SAE_Python**](https://github.com/jeremyedu2005/SAE_python) mais avec une logique plus longue,structuré et compréhensible.
